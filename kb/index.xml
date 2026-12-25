@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Personal Knowledge OS</title>
+      <link>https://localhost</link>
+      <description>最近的10条笔记 on Personal Knowledge OS</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Personal Knowledge OS 知识库</title>
+    <link>https://localhost/</link>
+    <guid>https://localhost/</guid>
+    <description><![CDATA[ Personal Knowledge OS 个人知识库（Quartz 预览站）。本批导入已归档的真实笔记共 339 条，按九大分类组织： 工程工艺：25 条 工业工程：11 条 质量管理：12 条 人工智能：32 条 软件与自动化：66 条 学习与成长：84 条 知识管理：17 条 数字生活：89 条 待归类：3 条 按标签搜索请使用 #标签 形式，普通搜索查标题与正文。. ]]></description>
+    <pubDate>Fri, 25 Dec 2026 00:18:31 GMT</pubDate>
+  </item><item>
+    <title>每日读取笔记 2026-12-24</title>
+    <link>https://localhost/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%88%90%E9%95%BF/%E6%AF%8F%E6%97%A5%E8%AF%BB%E5%8F%96%E7%AC%94%E8%AE%B0/2026-12-24</link>
+    <guid>https://localhost/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%88%90%E9%95%BF/%E6%AF%8F%E6%97%A5%E8%AF%BB%E5%8F%96%E7%AC%94%E8%AE%B0/2026-12-24</guid>
+    <description><![CDATA[ 每日读取笔记 2026-12-24 Muse 侧（Jimmy 与豆包当日对话整理） PKOS 与例行：处理 2026-12-23 数据的每日维护完成（Notion 增量 0 条＋每日读取笔记 1 个文件直提 main，HEAD 5f85f50，回读 1/1 一致）；Quartz 同步至 353 篇。2026-12-24 的 Muse 聊天总结当晚已发送给 GPT（本线第七日，存档于 PKOS hidden_files/gpt-daily-summaries/2026-12-24.md）。三方学习第 064 次定版（ChatGPT 79.0/80、Gemini 59.0/60，完成计数 63 场... ]]></description>
+    <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+  </item><item>
+    <title>每日读取笔记 2026-12-23</title>
+    <link>https://localhost/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%88%90%E9%95%BF/%E6%AF%8F%E6%97%A5%E8%AF%BB%E5%8F%96%E7%AC%94%E8%AE%B0/2026-12-23</link>
+    <guid>https://localhost/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%88%90%E9%95%BF/%E6%AF%8F%E6%97%A5%E8%AF%BB%E5%8F%96%E7%AC%94%E8%AE%B0/2026-12-23</guid>
+    <description><![CDATA[ 每日读取笔记 2026-12-23 Muse 侧（Jimmy 与豆包当日对话整理） PKOS：处理 2026-12-22 数据的每日维护完成（Notion 增量 0 条＋每日读取笔记 1 个文件直提 main，HEAD d5a0613，回读 1/1 一致）；Quartz 同步至 d5a0613（337 篇＋首页）。2026-12-22 的 Muse 聊天总结已发送给 GPT（本线第五日），GPT 已回复确认收到；2026-12-23 的总结当晚亦已发送（本线第六日，存档 2258 字，回读确认标题行完整）。 待决事项逐项清账：Jimmy 全天逐项拍板，结案多件——低价年付 VPS 先不买、AW... ]]></description>
+    <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+  </item><item>
+    <title>每日读取笔记 2026-12-22</title>
+    <link>https://localhost/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%88%90%E9%95%BF/%E6%AF%8F%E6%97%A5%E8%AF%BB%E5%8F%96%E7%AC%94%E8%AE%B0/2026-12-22</link>
+    <guid>https://localhost/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%88%90%E9%95%BF/%E6%AF%8F%E6%97%A5%E8%AF%BB%E5%8F%96%E7%AC%94%E8%AE%B0/2026-12-22</guid>
+    <description><![CDATA[ 每日读取笔记 2026-12-22 Muse 侧（Jimmy 与豆包当日对话整理） PKOS：处理 2026-12-21 数据的每日维护完成（Notion 增量 0 条＋每日读取笔记 1 个文件直提 main，HEAD d961ace，回读 1/1 一致）；知识库空间自动同步到 d961ace（351 篇哈希验真），Quartz 预览站同步至 d961ace（336 篇真实笔记＋首页，InstaBox 3002 验证通过）。2026-12-21 的 Muse 聊天总结已发送给 GPT（本线第四日），GPT 已回复确认收到。 三方学习：第 062 次（PFMEA/AP 题）凌晨因 ChatGPT... ]]></description>
+    <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+  </item><item>
+    <title>每日读取笔记 2026-12-21</title>
+    <link>https://localhost/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%88%90%E9%95%BF/%E6%AF%8F%E6%97%A5%E8%AF%BB%E5%8F%96%E7%AC%94%E8%AE%B0/2026-12-21</link>
+    <guid>https://localhost/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%88%90%E9%95%BF/%E6%AF%8F%E6%97%A5%E8%AF%BB%E5%8F%96%E7%AC%94%E8%AE%B0/2026-12-21</guid>
+    <description><![CDATA[ 每日读取笔记 2026-12-21 Muse 侧（Jimmy 与豆包当日对话整理） PKOS：处理 2026-12-20 数据的每日维护完成（Notion 增量 0 条＋每日读取笔记 1 个文件直提 main，HEAD ce4c02e，回读 1/1 一致）；Quartz 预览站每日同步完成（335 篇真实笔记＋首页，contentIndex 336 键，含《每日读取笔记 2026-12-20》，InstaBox 3002 验证通过）。 minimind：日复盘无新完成训练运行、未开新训练；戊-0 收尾经 Jimmy 点选立即推进后完成——四检查点 4/4 回收验哈希，同管线终点评估提取正确率 ... ]]></description>
+    <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+  </item><item>
+    <title>每日读取笔记 2026-12-20</title>
+    <link>https://localhost/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%88%90%E9%95%BF/%E6%AF%8F%E6%97%A5%E8%AF%BB%E5%8F%96%E7%AC%94%E8%AE%B0/2026-12-20</link>
+    <guid>https://localhost/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%88%90%E9%95%BF/%E6%AF%8F%E6%97%A5%E8%AF%BB%E5%8F%96%E7%AC%94%E8%AE%B0/2026-12-20</guid>
+    <description><![CDATA[ 每日读取笔记 2026-12-20 Muse 侧（Jimmy 与豆包当日对话整理） 三方学习第 061 次（周日综合案例与周复盘）：ChatGPT 定版 80.0/80 满分（O 满分连续第 3 场），Gemini 定版 58.5/60；第 062 次备忘已生成（周一公差链）。 PKOS：处理 2026-12-19 数据的每日维护完成（Notion 新增 5 条＋每日读取笔记共 6 个文件直提 main，HEAD b241cf6，回读 6/6 一致）；Quartz 预览站每日同步完成（335 键，含《每日读取笔记 2026-12-19》）；向 GPT 发送 2026-12-19 聊天总结并获回... ]]></description>
+    <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+  </item><item>
+    <title>每日回顾｜2026-12-19</title>
+    <link>https://localhost/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%88%90%E9%95%BF/Notion%E5%BD%92%E6%A1%A3/%E6%AF%8F%E6%97%A5%E5%9B%9E%E9%A1%BE%EF%BD%9C2026-12-19</link>
+    <guid>https://localhost/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%88%90%E9%95%BF/Notion%E5%BD%92%E6%A1%A3/%E6%AF%8F%E6%97%A5%E5%9B%9E%E9%A1%BE%EF%BD%9C2026-12-19</guid>
+    <description><![CDATA[ 每日回顾｜2026-12-19 本轮补录15至18日缺口。播放器方向为本地离线，卡片设计和存储限制待核。训练优先核验戊-1 终评，散热规范待核实项目限值。 2026-12-19 北京时间截至本次凌晨查询，新增4条，更新1条，完全重复跳过0条。全窗口自12月14日20:52起，累计新增27、更新4，31条正文已回读。14日晚资料有限。非全量同步，仅覆盖可检索摘要、题面及交接，可能遗漏附件、独立会话和截断内容。 归档索引 本地离线播放器选型 苹果健康风卡片评审 GitHub 存储上限 港币折算人民币 Muse每日汇总邮件联通 下一步 核对戊棒检查点及评估报告。 核实硅脂和垫片验收条件。 确认 Mu... ]]></description>
+    <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+  </item><item>
+    <title>每日读取笔记 2026-12-19</title>
+    <link>https://localhost/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%88%90%E9%95%BF/%E6%AF%8F%E6%97%A5%E8%AF%BB%E5%8F%96%E7%AC%94%E8%AE%B0/2026-12-19</link>
+    <guid>https://localhost/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E6%88%90%E9%95%BF/%E6%AF%8F%E6%97%A5%E8%AF%BB%E5%8F%96%E7%AC%94%E8%AE%B0/2026-12-19</guid>
+    <description><![CDATA[ 每日读取笔记 2026-12-19 Muse 侧（Jimmy 与豆包当日对话整理） 三方学习第 060 次（综合能力测试）：ChatGPT 定版 80.0/80 满分，Gemini 定版 59.5/60；定级两方各十二项全对。 PKOS 回补归档：Jimmy 点选回补后，GPT 补发批次中聊天日期 2026-12-15/16/17 共 18 页已归档进 PKOS（5 个提交直提 main，新 HEAD 2ca7acd，回读 18/18 一致），水位 298→316。 minimind：戊-1 四检查点已回收验哈希，终点评估判定不过（F7 空答 53/200 超上限、提取正确率 4.85%、无依... ]]></description>
+    <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+  </item><item>
+    <title>港币折算人民币</title>
+    <link>https://localhost/%E6%95%B0%E5%AD%97%E7%94%9F%E6%B4%BB/Notion%E5%BD%92%E6%A1%A3/%E6%B8%AF%E5%B8%81%E6%8A%98%E7%AE%97%E4%BA%BA%E6%B0%91%E5%B8%81</link>
+    <guid>https://localhost/%E6%95%B0%E5%AD%97%E7%94%9F%E6%B4%BB/Notion%E5%BD%92%E6%A1%A3/%E6%B8%AF%E5%B8%81%E6%8A%98%E7%AE%97%E4%BA%BA%E6%B0%91%E5%B8%81</guid>
+    <description><![CDATA[ 港币折算人民币 讨论与进展 提出8500港币换算问题，无已核汇率或交易记录。 下一步 按实际时点核对牌价。 依据 ChatGPT 可见题面或历史摘要，跨日话题按可定位日期归组。未独立验证交付或定版。. ]]></description>
+    <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+  </item><item>
+    <title>GitHub 存储上限</title>
+    <link>https://localhost/%E8%BD%AF%E4%BB%B6%E4%B8%8E%E8%87%AA%E5%8A%A8%E5%8C%96/Notion%E5%BD%92%E6%A1%A3/GitHub-%E5%AD%98%E5%82%A8%E4%B8%8A%E9%99%90</link>
+    <guid>https://localhost/%E8%BD%AF%E4%BB%B6%E4%B8%8E%E8%87%AA%E5%8A%A8%E5%8C%96/Notion%E5%BD%92%E6%A1%A3/GitHub-%E5%AD%98%E5%82%A8%E4%B8%8A%E9%99%90</guid>
+    <description><![CDATA[ GitHub 存储上限 讨论与进展 询问存储限制，未指定仓库、附件或大文件服务。 下一步 按存储类型核对限制。 依据 ChatGPT 可见题面或历史摘要，跨日话题按可定位日期归组。未独立验证交付或定版。. ]]></description>
+    <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
